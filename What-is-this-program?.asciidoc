@@ -1,0 +1,11 @@
+__What is this program?__
+
+**This program allows you to open all the cosmetics in the Lunar Client.**
+
+__Is there a virus in the program?__
+
+**No, there are no viruses in the program.**
+
+__Does everyone see cosmetics?__
+
+**No.**

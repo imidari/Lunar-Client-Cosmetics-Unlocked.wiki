@@ -1,6 +1,6 @@
 __What is this program?__
 
-**This program allows you to open all the cosmetics in the Lunar Client.**
+**This program allows you to unlock all the cosmetics in the Lunar Client.**
 
 __Is there a virus in the program?__
 
